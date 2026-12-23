@@ -19,13 +19,46 @@
     ],
     "steps": [
       "Marinate beef: Slice 300 grams beef thinly and mix with 2 tsp soy sauce, 1 tsp sugar, 1½ tsp minced garlic and ½ tsp black pepper. ",
-      "Sauce: Mix 3 tbsp soy sauce, 2 tsp sugar, 2 tbsp sesame oil, ½ tsp minced garlic and ½ tsp black pepper.",
-      "Boil noodles:  Boil 250 grams noodles for the packet time. Rinse, drain well and add to the bowl.",
+      "Sauce: Mix 5 tbsp soy sauce, 2 tsp sugar, 3 tbsp sesame oil, 1½ tsp minced garlic and ½ tsp black pepper.",
+      "Boil noodles:  Boil 250 grams noodles for the packet time. Rinse, drain well and add to the bowl. Cut the noodles in to fourths.",
+      "Boil spinach: Boil spinach for 2-3mins and cut into smaller pieces.",
       "Onions and mushrooms: Stir-fry onion, the whites of spring onions and mushrooms with salt and oil",
-      "Other vegetables: fry 2 carrots. Add 300 grams baby spinach and the spring onion greens with salt and oil, and cook until wilted. Drain off excess liquid and add to the bowl.",
+      "Other vegetables: fry carrots and the spring onion greens with salt and oil, and cook until wilted. Drain off excess liquid and add to the bowl.",
       "Sear beef: Cook the beef in the remaining oil until just cooked through. ",
       "Toss: Toss everything with 1½ tbsp sesame seeds. Taste and add more soy if needed."
     ],
     "id": "r1797931806939"
+  },
+  {
+    "country": "Korean",
+    "title": "Kimchi",
+    "ingredients": [
+      "About 1.6 kg napa cabbage (2 kg max)",
+      "Non-iodised salt",
+      "100 ml water",
+      "1 tbsp rice flour",
+      "1 pinch of salt",
+      "1 of a large daikon radish",
+      "2 spring onions",
+      "1 small white onion",
+      "½ nashi pear",
+      "1 thumb-sized piece of ginger",
+      "1 whole head of garlic (about 10 cloves)",
+      "1 chili, without seeds",
+      "A little brown sugar",
+      "60g gochugaru",
+      "50 ml fish sauce"
+    ],
+    "steps": [
+      "Salt the cabbages: Cut the napa cabbages in to fourths, salt well, weigh down and leave for 3-4 hours without adding water. ",
+      "Rinse the cabbages: Rinse 2–3 times and drain well.",
+      "Make the paste: Mix the water, rice flour and salt while cold, then bring to a boil, stirring. Let it cool.",
+      "Make the sauce: Dice ⅓ of daikon radish, white parts of spring onions, onion, nashi pear, ginger, chili. Add to mixer with garlic cloves and sugar. ",
+      "Cut the vegetables: Julienne the remaining radish and the spring onion greens.",
+      "Mix: Combine the gochugaru, paste, sauce, fish sauce and julienned vegetables. Rub this thoroughly into the cabbage.",
+      "Pack: Press into a container, pour any remaining sauce over the top and close. Leave some headspace, as it bubbles.",
+      "Ferment: Leave at room temperature for 3 days, then about 1–2 weeks in the fridge."
+    ],
+    "id": "r1798028514595"
   }
 ]
